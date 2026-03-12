@@ -102,3 +102,14 @@ Now you are good to go.
 ![](https://i.imgur.com/3zh3YKd.png)
 #### Logout: [http://localhost:8001/logout](http://localhost:8001/logout)
 
+## Collaboration Update
+
+This project was updated to demonstrate
+collaborative development using GitHub
+fork and pull request workflow.
+
+Changes include:
+- Creating a feature branch
+- Updating documentation
+- Submitting pull request
+
